@@ -16,7 +16,7 @@ const firebaseConfig = {
 };
 
 const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);vv
+const auth = getAuth(app);
 
 const ERRORS = {
   'auth/invalid-email': 'That email address looks invalid.',
