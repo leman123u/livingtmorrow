@@ -1,0 +1,396 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - link "LIVING TOMORROW" [ref=e5] [cursor=pointer]:
+      - /url: "#top"
+      - generic [aria-hidden] [ref=e6]: LT
+    - navigation "Primary" [ref=e8]:
+      - link "Residences" [ref=e9] [cursor=pointer]:
+        - /url: "#residences"
+      - link "Rooms" [ref=e10] [cursor=pointer]:
+        - /url: "#rooms"
+      - link "Atelier" [ref=e11] [cursor=pointer]:
+        - /url: "#atelier"
+      - link "Light" [ref=e12] [cursor=pointer]:
+        - /url: "#light"
+      - link "Collection (0)" [ref=e13] [cursor=pointer]:
+        - /url: "#collection"
+      - button "Sign in" [ref=e15] [cursor=pointer]
+      - link "Private viewing" [ref=e16] [cursor=pointer]:
+        - /url: "#visit"
+  - region "Introduction" [ref=e17]:
+    - heading "Living Tomorrow" [level=1]:
+      - generic [aria-hidden] [ref=e18]: LIVING
+      - generic [aria-hidden] [ref=e19]: TOMORROW
+    - generic [ref=e20]:
+      - paragraph [ref=e21]: An exhibition of residences for the next half-century. Walk through six speculative houses, step inside their rooms, and compose your own — material by material, hour by hour.
+      - generic [ref=e22]:
+        - link "Enter the Atelier" [ref=e23] [cursor=pointer]:
+          - /url: "#atelier"
+        - link "View the residences" [ref=e24] [cursor=pointer]:
+          - /url: "#residences"
+    - generic [ref=e25]:
+      - generic [ref=e26]: Pavilion 01 — Speculative residences
+      - generic [ref=e27]: Six houses · Three rooms · Five lights
+      - generic [ref=e28]: Model rotating · move to tilt
+  - generic [ref=e31]:
+    - generic [ref=e32]:
+      - text: Strata House
+      - generic [ref=e33]: Atacama Desert, Chile
+    - generic [ref=e35]:
+      - text: Tidal Pavilion
+      - generic [ref=e36]: Lofoten, Norway
+    - generic [ref=e38]:
+      - text: Canopy Tower
+      - generic [ref=e39]: Singapore
+    - generic [ref=e41]:
+      - text: Monolith Retreat
+      - generic [ref=e42]: Hokkaido, Japan
+    - generic [ref=e44]:
+      - text: Bridge House
+      - generic [ref=e45]: Dolomites, Italy
+    - generic [ref=e47]:
+      - text: Lattice Villa
+      - generic [ref=e48]: Marrakech, Morocco
+    - generic [ref=e50]:
+      - text: Strata House
+      - generic [ref=e51]: Atacama Desert, Chile
+    - generic [ref=e53]:
+      - text: Tidal Pavilion
+      - generic [ref=e54]: Lofoten, Norway
+    - generic [ref=e56]:
+      - text: Canopy Tower
+      - generic [ref=e57]: Singapore
+    - generic [ref=e59]:
+      - text: Monolith Retreat
+      - generic [ref=e60]: Hokkaido, Japan
+    - generic [ref=e62]:
+      - text: Bridge House
+      - generic [ref=e63]: Dolomites, Italy
+    - generic [ref=e65]:
+      - text: Lattice Villa
+      - generic [ref=e66]: Marrakech, Morocco
+  - region "Tomorrow’s luxury is not more space. It is better light, honest material, and rooms that answer to the hour." [ref=e68]:
+    - generic [ref=e69]:
+      - paragraph [ref=e70]: § 00 — Premise
+      - heading "Tomorrow’s luxury is not more space. It is better light, honest material, and rooms that answer to the hour." [level=2] [ref=e71]
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - generic [ref=e74]: "01"
+        - heading "Light is a material" [level=3] [ref=e75]
+        - paragraph [ref=e76]: Every room here is rendered under a living sky. Change the hour and the stone, wood and fabric change with it.
+      - generic [ref=e77]:
+        - generic [ref=e78]: "02"
+        - heading "Rooms that change their mood" [level=3] [ref=e79]
+        - paragraph [ref=e80]: "Instead of more furniture, more range: one room that can be dawn-quiet, noon-bright or lamp-warm at night."
+      - generic [ref=e81]:
+        - generic [ref=e82]: "03"
+        - heading "Built to be kept" [level=3] [ref=e83]
+        - paragraph [ref=e84]: Earth, stone, timber, lime. Materials that age into character rather than out of fashion.
+  - region "Six residences" [ref=e85]:
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - generic [ref=e88]: § 01 — The collection
+        - heading "Six residences" [level=2] [ref=e89]
+      - paragraph [ref=e90]: Concept houses for six climates. Pick one to see its massing model, then step inside to furnish it.
+    - generic [ref=e91]:
+      - list [ref=e92]:
+        - listitem [ref=e93]:
+          - button "01 Strata House Atacama Desert, Chile" [pressed] [ref=e94] [cursor=pointer]:
+            - generic [ref=e95]: "01"
+            - generic [ref=e96]:
+              - generic [ref=e97]: Strata House
+              - generic [ref=e98]: Atacama Desert, Chile
+        - listitem [ref=e101]:
+          - button "02 Tidal Pavilion Lofoten, Norway" [ref=e102] [cursor=pointer]:
+            - generic [ref=e103]: "02"
+            - generic [ref=e104]:
+              - generic [ref=e105]: Tidal Pavilion
+              - generic [ref=e106]: Lofoten, Norway
+        - listitem [ref=e109]:
+          - button "03 Canopy Tower Singapore" [ref=e110] [cursor=pointer]:
+            - generic [ref=e111]: "03"
+            - generic [ref=e112]:
+              - generic [ref=e113]: Canopy Tower
+              - generic [ref=e114]: Singapore
+        - listitem [ref=e117]:
+          - button "04 Monolith Retreat Hokkaido, Japan" [ref=e118] [cursor=pointer]:
+            - generic [ref=e119]: "04"
+            - generic [ref=e120]:
+              - generic [ref=e121]: Monolith Retreat
+              - generic [ref=e122]: Hokkaido, Japan
+        - listitem [ref=e125]:
+          - button "05 Bridge House Dolomites, Italy" [ref=e126] [cursor=pointer]:
+            - generic [ref=e127]: "05"
+            - generic [ref=e128]:
+              - generic [ref=e129]: Bridge House
+              - generic [ref=e130]: Dolomites, Italy
+        - listitem [ref=e133]:
+          - button "06 Lattice Villa Marrakech, Morocco" [ref=e134] [cursor=pointer]:
+            - generic [ref=e135]: "06"
+            - generic [ref=e136]:
+              - generic [ref=e137]: Lattice Villa
+              - generic [ref=e138]: Marrakech, Morocco
+      - article [ref=e141]:
+        - generic [ref=e142]:
+          - img "Rotating massing model of Strata House" [ref=e144]
+          - generic [ref=e185]:
+            - generic [ref=e186]: Massing model · 01 / 06
+            - generic [ref=e187]: 23.8° S 68.2° W
+          - generic [ref=e188]:
+            - button "Previous residence" [ref=e189] [cursor=pointer]
+            - button "Next residence" [ref=e192] [cursor=pointer]
+          - generic:
+            - generic: "01"
+            - generic: Hyper-arid · high sun
+        - generic [ref=e195]:
+          - generic [ref=e196]:
+            - heading "Strata House" [level=3] [ref=e197]
+            - paragraph [ref=e198]: Atacama Desert, Chile · Concept 2034
+            - paragraph [ref=e199]: Four plates of compressed site earth slide past one another, each shift opening a terrace to a different horizon. Glass is held deep in the shade of the plates above.
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - generic [ref=e202]: Programme
+              - generic [ref=e203]: Residence + observatory
+            - generic [ref=e204]:
+              - generic [ref=e205]: Levels
+              - generic [ref=e206]: "3"
+            - generic [ref=e207]:
+              - generic [ref=e208]: Strategy
+              - generic [ref=e209]: Shade plates, thermal mass
+            - generic [ref=e210]:
+              - generic [ref=e211]: Rammed earth
+              - generic [ref=e213]: Smoked glass
+              - generic [ref=e215]: Travertine
+            - link "Furnish its living" [ref=e217] [cursor=pointer]:
+              - /url: "#atelier"
+  - region "Three rooms" [ref=e220]:
+    - generic [ref=e221]:
+      - generic [ref=e222]:
+        - generic [ref=e223]:
+          - generic [ref=e224]: § 02 — Interiors
+          - heading "Three rooms" [level=2] [ref=e225]
+        - paragraph [ref=e226]: Each room is a working model. Choose one to open it in the Atelier, where every surface and every hour is yours to set.
+      - generic [ref=e227]:
+        - link "Room 01 Plan 1:50 The Gathering Room Low, wide and turned to the light — a room that changes its mood rather than its furniture. Open in the Atelier" [ref=e228] [cursor=pointer]:
+          - /url: "#atelier"
+          - generic [ref=e229]:
+            - generic [ref=e230]: Room 01
+            - generic [ref=e231]: Plan 1:50
+          - generic [ref=e252]:
+            - heading "The Gathering Room" [level=3] [ref=e253]
+            - paragraph [ref=e254]: Low, wide and turned to the light — a room that changes its mood rather than its furniture.
+          - generic [ref=e255]: Open in the Atelier
+        - 'link "Room 02 Plan 1:50 The Night Room A calm envelope for sleep: deep textiles, soft pools of light, one window for waking. Open in the Atelier" [ref=e258] [cursor=pointer]':
+          - /url: "#atelier"
+          - generic [ref=e259]:
+            - generic [ref=e260]: Room 02
+            - generic [ref=e261]: Plan 1:50
+          - generic [ref=e282]:
+            - heading "The Night Room" [level=3] [ref=e283]
+            - paragraph [ref=e284]: "A calm envelope for sleep: deep textiles, soft pools of light, one window for waking."
+          - generic [ref=e285]: Open in the Atelier
+        - link "Room 03 Plan 1:50 The Hearth Kitchen A stone island at the centre and a ribbon of glass at eye level — cooking as a performance of light. Open in the Atelier" [ref=e288] [cursor=pointer]:
+          - /url: "#atelier"
+          - generic [ref=e289]:
+            - generic [ref=e290]: Room 03
+            - generic [ref=e291]: Plan 1:50
+          - generic [ref=e310]:
+            - heading "The Hearth Kitchen" [level=3] [ref=e311]
+            - paragraph [ref=e312]: A stone island at the centre and a ribbon of glass at eye level — cooking as a performance of light.
+          - generic [ref=e313]: Open in the Atelier
+  - region "Compose a room" [ref=e316]:
+    - generic [ref=e317]:
+      - generic [ref=e318]:
+        - generic [ref=e319]: § 03 — Atelier
+        - heading "Compose a room" [level=2] [ref=e320]
+      - group "Choose a room" [ref=e321]:
+        - button "Living" [pressed] [ref=e322] [cursor=pointer]
+        - button "Bedroom" [ref=e323] [cursor=pointer]
+        - button "Kitchen" [ref=e324] [cursor=pointer]
+    - generic [ref=e325]:
+      - generic [ref=e326]:
+        - generic [ref=e327]:
+          - img "The Gathering Room rendered in Smoked oak, Lime plaster and Bouclé, lit for golden" [ref=e328]
+          - generic:
+            - generic: The Gathering Room
+            - generic: Golden · 18:40 · 2900 K
+          - generic: Drag to orbit
+          - generic [ref=e431]:
+            - group "Camera" [ref=e432]:
+              - button "Eye level" [pressed] [ref=e433] [cursor=pointer]
+              - button "Elevated" [ref=e434] [cursor=pointer]
+              - button "Plan" [ref=e435] [cursor=pointer]
+            - generic [ref=e436]:
+              - generic [ref=e437]: Orbit
+              - slider "Orbit" [ref=e438] [cursor=pointer]: "24"
+        - generic [ref=e439]:
+          - generic [ref=e440]:
+            - generic [ref=e441]: Material board · lit at 2900 K
+            - generic [ref=e442]: Smoked oak
+            - generic [ref=e444]: Lime plaster
+            - generic [ref=e446]: Walnut
+            - generic [ref=e448]: Calacatta
+            - generic [ref=e450]: Bouclé
+          - generic [ref=e452]:
+            - generic [ref=e453]:
+              - generic [ref=e454]: Floor
+              - generic [ref=e455]: Smoked oak — Wide plank, hand-oiled
+            - generic [ref=e456]:
+              - generic [ref=e457]: Walls
+              - generic [ref=e458]: Lime plaster — Hand-troweled
+            - generic [ref=e459]:
+              - generic [ref=e460]: Joinery
+              - generic [ref=e461]: Walnut — Satin lacquer
+            - generic [ref=e462]:
+              - generic [ref=e463]: Stone
+              - generic [ref=e464]: Calacatta — Polished, bold vein
+            - generic [ref=e465]:
+              - generic [ref=e466]: Textile
+              - generic [ref=e467]: Bouclé — Wool loop
+            - paragraph [ref=e468]: Low, wide and turned to the light — a room that changes its mood rather than its furniture.
+      - complementary "Room controls" [ref=e469]:
+        - generic [ref=e470]:
+          - generic [ref=e471]:
+            - heading "Materials" [level=3] [ref=e472]
+            - generic [ref=e473]: 5 surfaces
+          - group "Surface" [ref=e474]:
+            - button "Floor" [pressed] [ref=e475] [cursor=pointer]
+            - button "Walls" [ref=e477] [cursor=pointer]
+            - button "Joinery" [ref=e479] [cursor=pointer]
+            - button "Stone" [ref=e481] [cursor=pointer]
+            - button "Textile" [ref=e483] [cursor=pointer]
+          - generic [ref=e485]:
+            - button "Smoked oak" [pressed] [ref=e486] [cursor=pointer]
+            - button "Travertine" [ref=e489] [cursor=pointer]
+            - button "Terrazzo" [ref=e492] [cursor=pointer]
+            - button "Basalt" [ref=e495] [cursor=pointer]
+          - generic [ref=e500]:
+            - generic [ref=e501]: Detail · Floor
+            - generic [ref=e502]: Smoked oak
+            - generic [ref=e503]: Wide plank, hand-oiled
+            - generic [ref=e504]: Warm and quiet underfoot; deepens as the light lowers.
+        - generic [ref=e505]:
+          - generic [ref=e506]:
+            - heading "Light" [level=3] [ref=e507]
+            - generic [ref=e508]: 18:40 — Golden
+          - group "Light scene" [ref=e509]:
+            - button "Dawn" [ref=e510] [cursor=pointer]
+            - button "Noon" [ref=e512] [cursor=pointer]
+            - button "Golden" [pressed] [ref=e514] [cursor=pointer]
+            - button "Night" [ref=e516] [cursor=pointer]
+            - button "Aurora" [ref=e518] [cursor=pointer]
+          - generic [ref=e520]:
+            - generic [ref=e521]:
+              - generic [ref=e522]: Intensity
+              - generic [ref=e523]: 88%
+            - slider "Intensity" [ref=e524] [cursor=pointer]: "88"
+          - generic [ref=e525]:
+            - generic [ref=e526]:
+              - generic [ref=e527]: Colour temperature
+              - generic [ref=e528]: 2900 K
+            - slider "Colour temperature" [ref=e529] [cursor=pointer]: "2900"
+          - button "Lamps OFF" [ref=e530] [cursor=pointer]:
+            - generic [ref=e531]: Lamps
+            - generic [ref=e534]: "OFF"
+        - generic [ref=e535]:
+          - button "Save to my residence" [ref=e536] [cursor=pointer]
+          - button "Compose for me" [ref=e539] [cursor=pointer]
+          - paragraph [ref=e540]
+  - region "One day, five rooms" [ref=e541]:
+    - generic [ref=e542]:
+      - generic [ref=e543]:
+        - generic [ref=e544]:
+          - generic [ref=e545]: § 04 — Light studies
+          - heading "One day, five rooms" [level=2] [ref=e546]
+        - paragraph [ref=e547]: The same room changes completely across a single day. Pick an hour to light the Atelier with it.
+      - generic [ref=e548]:
+        - link "06:10 Dawn Cool violet ambient, a first blush of warm sun. 3600 K · daylight" [ref=e549] [cursor=pointer]:
+          - /url: "#atelier"
+          - generic [ref=e550]: 06:10
+          - generic [ref=e551]:
+            - generic [ref=e552]: Dawn
+            - generic [ref=e553]: Cool violet ambient, a first blush of warm sun.
+            - generic [ref=e554]: 3600 K · daylight
+        - link "12:30 Noon High, neutral light. Materials read true. 5600 K · daylight" [ref=e555] [cursor=pointer]:
+          - /url: "#atelier"
+          - generic [ref=e556]: 12:30
+          - generic [ref=e557]:
+            - generic [ref=e558]: Noon
+            - generic [ref=e559]: High, neutral light. Materials read true.
+            - generic [ref=e560]: 5600 K · daylight
+        - link "18:40 Golden Long amber rays rake across the floor. 2900 K · daylight" [ref=e561] [cursor=pointer]:
+          - /url: "#atelier"
+          - generic [ref=e562]: 18:40
+          - generic [ref=e563]:
+            - generic [ref=e564]: Golden
+            - generic [ref=e565]: Long amber rays rake across the floor.
+            - generic [ref=e566]: 2900 K · daylight
+        - link "22:15 Night Moonlit glass, lamps and backlit stone. 2700 K · lamps on" [ref=e567] [cursor=pointer]:
+          - /url: "#atelier"
+          - generic [ref=e568]: 22:15
+          - generic [ref=e569]:
+            - generic [ref=e570]: Night
+            - generic [ref=e571]: Moonlit glass, lamps and backlit stone.
+            - generic [ref=e572]: 2700 K · lamps on
+        - link "01:30 Aurora A northern sky pours green into the room. 6800 K · lamps on" [ref=e573] [cursor=pointer]:
+          - /url: "#atelier"
+          - generic [ref=e574]: 01:30
+          - generic [ref=e575]:
+            - generic [ref=e576]: Aurora
+            - generic [ref=e577]: A northern sky pours green into the room.
+            - generic [ref=e578]: 6800 K · lamps on
+  - region "Saved compositions" [ref=e579]:
+    - generic [ref=e580]:
+      - generic [ref=e581]:
+        - generic [ref=e582]:
+          - generic [ref=e583]: § 05 — Your residence
+          - heading "Saved compositions" [level=2] [ref=e584]
+        - paragraph [ref=e585]: Everything you save in the Atelier gathers here. Reopen a composition to keep refining it, or bring them to a private viewing.
+      - generic [ref=e586]:
+        - generic [ref=e587]:
+          - generic [ref=e588]: Nothing saved yet
+          - generic [ref=e589]: Compose a room, then press “Save to my residence”.
+        - link "Go to the Atelier" [ref=e590] [cursor=pointer]:
+          - /url: "#atelier"
+  - region "Request a private viewing" [ref=e591]:
+    - generic [ref=e592]:
+      - generic [ref=e593]:
+        - generic [ref=e594]: § 06 — Visit
+        - heading "Request a private viewing" [level=2] [ref=e595]
+        - paragraph [ref=e596]: Walk the full-scale rooms with a host. Your saved compositions are prepared before you arrive, lit at the hours you chose.
+      - generic [ref=e598]:
+        - generic [ref=e599]:
+          - generic [ref=e600]: Name
+          - textbox "Name" [ref=e601]
+        - generic [ref=e602]:
+          - generic [ref=e603]: Email
+          - textbox "Email" [ref=e604]
+        - generic [ref=e605]:
+          - generic [ref=e606]: Day
+          - group "Day" [ref=e607]:
+            - button "Thursday" [ref=e608] [cursor=pointer]
+            - button "Friday" [pressed] [ref=e609] [cursor=pointer]
+            - button "Saturday" [ref=e610] [cursor=pointer]
+        - generic [ref=e611]:
+          - generic [ref=e612]: Hour
+          - group "Hour" [ref=e613]:
+            - button "10:00 · Morning" [ref=e614] [cursor=pointer]
+            - button "14:00 · Noon" [ref=e615] [cursor=pointer]
+            - button "18:40 · Golden" [pressed] [ref=e616] [cursor=pointer]
+        - paragraph [ref=e617]
+        - button "Request viewing" [ref=e618] [cursor=pointer]
+  - contentinfo [ref=e621]:
+    - link "Back to top" [ref=e622] [cursor=pointer]:
+      - /url: "#top"
+      - text: LIVING TOMORROW
+    - generic [ref=e623]:
+      - generic [ref=e624]: A speculative exhibition. All residences are concept studies.
+      - generic [ref=e625]:
+        - link "Residences" [ref=e626] [cursor=pointer]:
+          - /url: "#residences"
+        - link "Atelier" [ref=e627] [cursor=pointer]:
+          - /url: "#atelier"
+        - link "Visit" [ref=e628] [cursor=pointer]:
+          - /url: "#visit"
+        - link "Top ↑" [ref=e629] [cursor=pointer]:
+          - /url: "#top"

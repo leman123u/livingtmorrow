@@ -1,0 +1,5 @@
+[     392ms] [ERROR] Failed to load resource: the server responded with a status of 405 () @ https://dribbble.com/shots/27377930-Lamplix-Crafted-Light-for-Modern-Living-Website-Design:1
+[    1775ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://dribbble.com/favicon.ico:1
+[   29825ms] [ERROR] Not signed in with the identity provider. @ https://dribbble.com/shots/27377930-Lamplix-Crafted-Light-for-Modern-Living-Website-Design:1
+[   30423ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:89
+[   34658ms] [WARNING] The resource https://cdn.dribbble.com/userupload/47734739/file/b094359949547faa683dd70b2bf3143d.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://dribbble.com/shots/27377930-Lamplix-Crafted-Light-for-Modern-Living-Website-Design:1

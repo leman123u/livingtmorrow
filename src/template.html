@@ -1,0 +1,406 @@
+<!-- LIVING TOMORROW page template: {{ value }} holes, <sc-for> loops and <sc-if> branches are filled by src/runtime.js -->
+<div id="top" class="lt-root" style="--accent: {{accent}}">
+
+<!-- ============ NAV ============ -->
+<header class="hdr">
+<div class="wrap hdr-in">
+<a class="brand" href="#top" onClick="{{ closeMenu }}"><span class="brand-mark" aria-hidden="true">LT</span><span class="brand-name">Living Tomorrow</span></a>
+<nav id="primary-nav" class="nav {{ menuCls }}" aria-label="Primary">
+<a href="#residences" onClick="{{ closeMenu }}">Residences</a>
+<a href="#rooms" onClick="{{ closeMenu }}">Rooms</a>
+<a href="#atelier" onClick="{{ closeMenu }}">Atelier</a>
+<a href="#light" onClick="{{ closeMenu }}">Light</a>
+<a href="#collection" onClick="{{ closeMenu }}">Collection <span class="count">{{savedCount}}</span></a>
+<a class="btn btn-dark btn-sm nav-cta" href="#visit" onClick="{{ closeMenu }}">Private viewing</a>
+</nav>
+<div class="hdr-actions">
+<lt-auth></lt-auth>
+<a class="btn btn-dark btn-sm hdr-cta lt-btn" href="#visit">Private viewing</a>
+<button class="burger" type="button" aria-label="Menu" aria-expanded="{{ menuOpen }}" aria-controls="primary-nav" onClick="{{ toggleMenu }}"><span></span><span></span></button>
+</div>
+</div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" aria-label="Introduction" onMouseMove="{{ heroMove }}">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow lt-rise"><span class="dot lt-pulse"></span>An exhibition of future residences</p>
+<h1 class="display lt-rise2" aria-label="Living, shaped by light">Living, shaped<br>by <em>light.</em></h1>
+<p class="lead lt-rise3">Walk through six speculative houses, step inside their rooms, and compose your own — material by material, hour by hour.</p>
+<div class="hero-cta lt-rise3">
+<a class="btn btn-dark lt-btn" href="#atelier">Enter the Atelier <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn-ghost lt-btn" href="#residences">View the residences</a>
+</div>
+<dl class="stats lt-rise3">
+<div><dt>Residences</dt><dd>06</dd></div>
+<div><dt>Rooms</dt><dd>03</dd></div>
+<div><dt>Light scenes</dt><dd>05</dd></div>
+</dl>
+</div>
+<div class="hero-stage">
+<div class="hero-arch">
+<div class="hero-glow" aria-hidden="true"></div>
+<div aria-hidden="true" class="hero-model">
+<div class="p3 lt-hero3d" style="position: absolute; left: 50%; top: 60%; width: 0; height: 0; transform: {{ heroT }}; transition: transform 1.2s cubic-bezier(.2,.7,.1,1)">
+<div class="p3 lt-spin" style="position: absolute; left: 0; top: 0; width: 0; height: 0">
+<div class="p3" style="position: absolute; left: 0; top: 0; width: 0; height: 0; transform: translate3d(0px, 150px, 0px)">
+<sc-for list="{{ heroFaces }}" as="f" hint-placeholder-count="0">
+<div style="position: absolute; left: 0; top: 0; width: {{f.w}}px; height: {{f.h}}px; transform-origin: 0 0; transform: {{f.t}}; background-color: {{f.c}}; background-image: {{f.img}}; background-size: {{f.sz}}; box-shadow: {{f.glow}}"></div>
+</sc-for>
+</div>
+</div>
+</div>
+</div>
+</div>
+<span class="chip"><span class="dot lt-pulse"></span>Model rotating · move to tilt</span>
+</div>
+</div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="mq" aria-hidden="true">
+<div class="mq-track lt-marquee">
+<sc-for list="{{ marquee }}" as="m" hint-placeholder-count="12">
+<span class="mq-item">{{m.name}}<i>{{m.place}}</i><b></b></span>
+</sc-for>
+</div>
+</div>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="sec" aria-labelledby="manifesto-h">
+<div class="wrap mf">
+<div class="mf-lead">
+<p class="eyebrow">00 — Premise</p>
+<h2 id="manifesto-h" class="title">Tomorrow’s luxury is not more space. It is <em>better light</em>, honest material, and rooms that answer to the hour.</h2>
+</div>
+<div class="mf-list">
+<div class="mf-item"><span class="num">01</span><div><h3>Light is a material</h3><p>Every room here is rendered under a living sky. Change the hour and the stone, wood and fabric change with it.</p></div></div>
+<div class="mf-item"><span class="num">02</span><div><h3>Rooms that change their mood</h3><p>Instead of more furniture, more range: one room that can be dawn-quiet, noon-bright or lamp-warm at night.</p></div></div>
+<div class="mf-item"><span class="num">03</span><div><h3>Built to be kept</h3><p>Earth, stone, timber, lime. Materials that age into character rather than out of fashion.</p></div></div>
+</div>
+</div>
+</section>
+
+<!-- ============ RESIDENCES ============ -->
+<section id="residences" class="sec sec-top0" aria-labelledby="res-h">
+<div class="wrap">
+<div class="sec-head">
+<div><p class="eyebrow">01 — The collection</p><h2 id="res-h" class="title">Six residences</h2></div>
+<p class="sub">Concept houses for six climates. Pick one to see its massing model, then step inside to furnish it.</p>
+</div>
+<div class="res-grid">
+<ol class="res-list">
+<sc-for list="{{ projItems }}" as="p" hint-placeholder-count="6">
+<li>
+<button class="res-row lt-row" type="button" onClick="{{p.pick}}" aria-pressed="{{p.pressed}}" style="background: {{p.bg}}; color: {{p.fg}}">
+<span class="res-num">{{p.num}}</span>
+<span class="res-name"><strong>{{p.name}}</strong><small>{{p.place}}</small></span>
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</button>
+</li>
+</sc-for>
+</ol>
+<article class="res-feature">
+<div class="res-stage" style="background: {{proj.ground}}">
+<div aria-hidden="true" class="res-grid-lines"></div>
+<div role="img" aria-label="{{proj.alt}}" style="position: absolute; inset: 0; perspective: 2000px; perspective-origin: 50% 30%">
+<div class="p3" style="position: absolute; left: 50%; top: 60%; width: 0; height: 0; transform: {{ projT }}">
+<div class="p3 lt-spin-model" style="position: absolute; left: 0; top: 0; width: 0; height: 0">
+<div class="p3" style="position: absolute; left: 0; top: 0; width: 0; height: 0; transform: {{ projLift }}">
+<sc-for list="{{ projFaces }}" as="f" hint-placeholder-count="0">
+<div style="position: absolute; left: 0; top: 0; width: {{f.w}}px; height: {{f.h}}px; transform-origin: 0 0; transform: {{f.t}}; background-color: {{f.c}}; background-image: {{f.img}}; background-size: {{f.sz}}; box-shadow: {{f.glow}}"></div>
+</sc-for>
+</div>
+</div>
+</div>
+</div>
+<div class="stage-cap"><span>Massing model · {{proj.num}} / 06</span><span class="muted">{{proj.coords}}</span></div>
+<div class="stage-nav">
+<button class="icon-btn lt-btn" type="button" onClick="{{ projPrev }}" aria-label="Previous residence"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
+<button class="icon-btn lt-btn" type="button" onClick="{{ projNext }}" aria-label="Next residence"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+</div>
+<div class="stage-foot"><span class="big-num">{{proj.num}}</span><span>{{proj.climate}}</span></div>
+</div>
+<div class="res-info">
+<div class="res-text">
+<h3>{{proj.name}}</h3>
+<p class="meta">{{proj.place}} · {{proj.year}}</p>
+<p class="body">{{proj.concept}}</p>
+</div>
+<div class="res-facts">
+<div class="fact"><span>Programme</span><span>{{proj.program}}</span></div>
+<div class="fact"><span>Levels</span><span>{{proj.levels}}</span></div>
+<div class="fact"><span>Strategy</span><span>{{proj.strategy}}</span></div>
+<div class="mats">
+<sc-for list="{{ proj.materials }}" as="mt" hint-placeholder-count="3">
+<span class="mat"><i style="background: {{mt.c}}"></i>{{mt.name}}</span>
+</sc-for>
+</div>
+<a class="btn btn-dark btn-block lt-btn" href="#atelier" onClick="{{ enterProject }}">Furnish its {{proj.roomLabel}}<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- ============ ROOMS GATEWAY ============ -->
+<section id="rooms" class="sec tint" aria-labelledby="rooms-h">
+<div class="wrap">
+<div class="sec-head">
+<div><p class="eyebrow">02 — Interiors</p><h2 id="rooms-h" class="title">Three rooms</h2></div>
+<p class="sub">Each room is a working model. Choose one to open it in the Atelier, where every surface and every hour is yours to set.</p>
+</div>
+<div class="room-grid">
+<sc-for list="{{ roomCards }}" as="r" hint-placeholder-count="3">
+<a class="lt-card room-card" href="#atelier" onClick="{{r.pick}}" style="border-color: {{r.border}}; background: {{r.bg}}">
+<div class="room-top"><span>Room {{r.num}}</span><span>Plan 1:50</span></div>
+<div aria-hidden="true" class="room-plan">
+<div style="position: relative; width: {{r.pw}}px; height: {{r.ph}}px">
+<sc-for list="{{ r.plan }}" as="q" hint-placeholder-count="8">
+<span style="position: absolute; left: {{q.l}}px; top: {{q.t}}px; width: {{q.w}}px; height: {{q.h}}px; background: {{q.bg}}; border: 1px solid {{q.bd}}; border-radius: {{q.r}}; box-sizing: border-box"></span>
+</sc-for>
+</div>
+</div>
+<div class="room-text"><h3>{{r.title}}</h3><p>{{r.desc}}</p></div>
+<span class="room-link">Open in the Atelier <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- ============ ATELIER ============ -->
+<section id="atelier" class="sec dark" aria-labelledby="atelier-h">
+<div class="wrap">
+<div class="sec-head">
+<div><p class="eyebrow">03 — Atelier</p><h2 id="atelier-h" class="title">Compose a room</h2></div>
+<div role="group" aria-label="Choose a room" class="seg">
+<sc-for list="{{ roomTabs }}" as="t" hint-placeholder-count="3">
+<button class="lt-btn" type="button" onClick="{{t.pick}}" aria-pressed="{{t.pressed}}" style="background: {{t.bg}}; color: {{t.fg}}">{{t.label}}</button>
+</sc-for>
+</div>
+</div>
+
+<div class="lt-atelier">
+<!-- STAGE -->
+<div class="at-main">
+<div class="stage" ref="{{ setStage }}" onPointerDown="{{ dragStart }}" onPointerMove="{{ dragMove }}" onPointerUp="{{ dragEnd }}" onPointerLeave="{{ dragEnd }}" style="background: {{ stageBg }}; cursor: {{ stageCursor }}">
+<div role="img" aria-label="{{ stageAlt }}" style="position: absolute; inset: 0; perspective: 2400px; perspective-origin: 50% 32%; opacity: {{ roomOpacity }}; transition: opacity .35s ease">
+<div class="p3" style="position: absolute; left: 50%; top: 58%; width: 0; height: 0; transform: {{ camT }}; transition: {{ camTr }}">
+<sc-for list="{{ faces }}" as="f" hint-placeholder-count="0">
+<div class="lt-face" style="position: absolute; left: 0; top: 0; width: {{f.w}}px; height: {{f.h}}px; transform-origin: 0 0; transform: {{f.t}}; background-color: {{f.c}}; background-image: {{f.img}}; background-size: {{f.sz}}; box-shadow: {{f.glow}}"></div>
+</sc-for>
+</div>
+</div>
+<div class="stage-title"><span>{{ roomTitle }}</span><small>{{ sceneLine }}</small></div>
+<div class="stage-hint"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M3 12h18M7 7l-4 5 4 5M17 7l4 5-4 5"></path></svg>Drag to orbit</div>
+<div class="stage-ctrls">
+<div role="group" aria-label="Camera" class="glass-group">
+<sc-for list="{{ viewBtns }}" as="v" hint-placeholder-count="3">
+<button class="lt-btn" type="button" onClick="{{v.pick}}" aria-pressed="{{v.pressed}}" style="background: {{v.bg}}; color: {{v.fg}}">{{v.label}}</button>
+</sc-for>
+</div>
+<div class="orbit">
+<label for="yaw">Orbit</label>
+<input id="yaw" type="range" min="-50" max="60" step="1" value="{{ yawVal }}" onChange="{{ onYaw }}">
+</div>
+</div>
+</div>
+
+<!-- board + spec -->
+<div class="at-sub">
+<div class="board">
+<span class="board-cap">Material board · lit at {{ kelvinVal }} K</span>
+<sc-for list="{{ board }}" as="b" hint-placeholder-count="5">
+<div style="position: absolute; left: {{b.l}}; top: {{b.t}}; width: {{b.w}}; height: {{b.h}}; transform: rotate({{b.r}}deg); background-color: {{b.c}}; background-image: {{b.img}}; background-size: {{b.sz}}; box-shadow: 0 18px 30px -12px rgba(0,0,0,.45); border-radius: 6px; transition: background-color .9s ease; z-index: {{b.z}}">
+<span class="board-tag">{{b.label}}</span>
+</div>
+</sc-for>
+</div>
+<div class="spec">
+<sc-for list="{{ specRows }}" as="s" hint-placeholder-count="5">
+<div class="spec-row"><span>{{s.slot}}</span><span><b>{{s.name}}</b><i> — {{s.finish}}</i></span></div>
+</sc-for>
+<p>{{ roomDesc }}</p>
+</div>
+</div>
+</div>
+
+<!-- PANEL -->
+<aside class="lt-panel" aria-label="Room controls">
+<div class="panel-sec">
+<div class="panel-head"><h3>Materials</h3><span>5 surfaces</span></div>
+<div role="group" aria-label="Surface" class="slot-tabs">
+<sc-for list="{{ slotTabs }}" as="s" hint-placeholder-count="5">
+<button class="lt-btn" type="button" onClick="{{s.pick}}" aria-pressed="{{s.pressed}}" style="border-color: {{s.border}}; background: {{s.bg}}">
+<span aria-hidden="true" style="background-color: {{s.c}}; background-image: {{s.img}}; background-size: {{s.sz}}"></span>{{s.label}}</button>
+</sc-for>
+</div>
+<div class="swatches">
+<sc-for list="{{ options }}" as="o" hint-placeholder-count="5">
+<button class="lt-swatch" type="button" onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" aria-label="{{o.name}}">
+<span class="sw" style="background-color: {{o.c}}; background-image: {{o.img}}; background-size: {{o.sz}}; box-shadow: {{o.ring}}"></span>
+<span class="sw-name" style="color: {{o.fg}}">{{o.name}}</span>
+</button>
+</sc-for>
+</div>
+<div class="detail">
+<div aria-hidden="true" class="detail-sw" style="background-color: {{detail.c}}; background-image: {{detail.img}}; background-size: {{detail.sz}}"></div>
+<div class="detail-text">
+<span class="detail-k">Detail · {{detail.slot}}</span>
+<strong>{{detail.name}}</strong>
+<span class="muted">{{detail.finish}}</span>
+<span>{{detail.note}}</span>
+</div>
+</div>
+</div>
+<div class="panel-sec">
+<div class="panel-head"><h3>Light</h3><span>{{ sceneTime }}</span></div>
+<div role="group" aria-label="Light scene" class="scene-btns">
+<sc-for list="{{ sceneBtns }}" as="s" hint-placeholder-count="5">
+<button class="lt-btn" type="button" onClick="{{s.pick}}" aria-pressed="{{s.pressed}}" style="color: {{s.fg}}">
+<span style="background: {{s.sky}}; box-shadow: {{s.ring}}"></span>{{s.name}}</button>
+</sc-for>
+</div>
+<div class="slider"><div><label for="lt-int">Intensity</label><span>{{ intensityPct }}%</span></div>
+<input id="lt-int" type="range" min="10" max="130" step="1" value="{{ intensityVal }}" onChange="{{ onIntensity }}"></div>
+<div class="slider"><div><label for="lt-k">Colour temperature</label><span>{{ kelvinVal }} K</span></div>
+<input id="lt-k" class="kelvin" type="range" min="2200" max="7500" step="50" value="{{ kelvinVal }}" onChange="{{ onKelvin }}"></div>
+<button class="lt-btn lamps" type="button" onClick="{{ toggleLamps }}" aria-pressed="{{ lampsPressed }}" style="border-color: {{ lampsBorder }}; background: {{ lampsBg }}">
+<span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"></path></svg>Lamps</span>
+<em style="color: {{ lampsFg }}">{{ lampsLabel }}</em>
+</button>
+</div>
+<div class="panel-sec panel-actions">
+<button class="btn btn-accent btn-block lt-btn" type="button" onClick="{{ save }}">Save to my residence<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"></path></svg></button>
+<button class="btn btn-outline-light btn-block lt-btn" type="button" onClick="{{ surprise }}">Compose for me</button>
+<p aria-live="polite" class="saved-msg">{{ savedMsg }}</p>
+</div>
+</aside>
+</div>
+</div>
+</section>
+
+<!-- ============ LIGHT STUDIES ============ -->
+<section id="light" class="sec" aria-labelledby="light-h">
+<div class="wrap">
+<div class="sec-head">
+<div><p class="eyebrow">04 — Light studies</p><h2 id="light-h" class="title">One day, five rooms</h2></div>
+<p class="sub">The same room changes completely across a single day. Pick an hour to light the Atelier with it.</p>
+</div>
+<div class="study-grid">
+<sc-for list="{{ studies }}" as="s" hint-placeholder-count="5">
+<a class="lt-card study" href="#atelier" onClick="{{s.pick}}" style="background: {{s.sky}}; border-color: {{s.border}}">
+<span class="study-time">{{s.time}}</span>
+<span class="study-body"><strong>{{s.name}}</strong><span>{{s.desc}}</span><small>{{s.k}} K · {{s.state}}</small></span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- ============ COLLECTION ============ -->
+<section id="collection" class="sec tint" aria-labelledby="col-h">
+<div class="wrap">
+<div class="sec-head">
+<div><p class="eyebrow">05 — Your residence</p><h2 id="col-h" class="title">Saved compositions</h2></div>
+<p class="sub">Everything you save in the Atelier gathers here. Reopen a composition to keep refining it, or bring them to a private viewing.</p>
+</div>
+<sc-if value="{{ noSaved }}" hint-placeholder-val="{{ true }}">
+<div class="empty">
+<div><strong>Nothing saved yet</strong><span>Compose a room, then press “Save to my residence”.</span></div>
+<a class="btn btn-dark lt-btn" href="#atelier">Go to the Atelier</a>
+</div>
+</sc-if>
+<sc-if value="{{ hasSaved }}" hint-placeholder-val="{{ false }}">
+<div class="saved-grid">
+<sc-for list="{{ saved }}" as="c" hint-placeholder-count="2">
+<article class="saved">
+<div aria-hidden="true" class="saved-sky" style="background: {{c.sky}}"></div>
+<div class="saved-chips">
+<sc-for list="{{ c.chips }}" as="ch" hint-placeholder-count="5">
+<span style="background-color: {{ch.c}}; background-image: {{ch.img}}; background-size: {{ch.sz}}"></span>
+</sc-for>
+</div>
+<div class="saved-body">
+<span class="eyebrow">Composition {{c.num}}</span>
+<strong>{{c.title}}</strong>
+<span class="muted">{{c.summary}}</span>
+<div class="saved-actions">
+<a class="btn btn-dark btn-sm lt-btn" href="#atelier" onClick="{{c.restore}}">Reopen</a>
+<button class="icon-btn icon-btn-line lt-btn" type="button" onClick="{{c.remove}}" aria-label="Remove composition {{c.num}}"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</sc-if>
+</div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section id="visit" class="sec" aria-labelledby="visit-h">
+<div class="wrap">
+<div class="visit">
+<div class="visit-copy">
+<p class="eyebrow">06 — Visit</p>
+<h2 id="visit-h" class="title">Request a private <em>viewing</em></h2>
+<p class="sub">Walk the full-scale rooms with a host. Your saved compositions are prepared before you arrive, lit at the hours you chose.</p>
+</div>
+<div class="visit-form">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<div class="form">
+<div class="field"><label for="v-name">Name</label>
+<input id="v-name" type="text" value="{{ vName }}" onChange="{{ onVName }}" autocomplete="name"></div>
+<div class="field"><label for="v-email">Email</label>
+<input id="v-email" type="email" value="{{ vEmail }}" onChange="{{ onVEmail }}" autocomplete="email"></div>
+<div class="field"><span class="label">Day</span>
+<div role="group" aria-label="Day" class="pills">
+<sc-for list="{{ days }}" as="d" hint-placeholder-count="3">
+<button class="pill lt-btn" type="button" onClick="{{d.pick}}" aria-pressed="{{d.pressed}}" style="background: {{d.bg}}; color: {{d.fg}}">{{d.label}}</button>
+</sc-for>
+</div></div>
+<div class="field"><span class="label">Hour</span>
+<div role="group" aria-label="Hour" class="pills">
+<sc-for list="{{ times }}" as="d" hint-placeholder-count="3">
+<button class="pill lt-btn" type="button" onClick="{{d.pick}}" aria-pressed="{{d.pressed}}" style="background: {{d.bg}}; color: {{d.fg}}">{{d.label}}</button>
+</sc-for>
+</div></div>
+<p aria-live="polite" class="form-err">{{ vErr }}</p>
+<button class="btn btn-accent btn-block lt-btn" type="button" onClick="{{ submitVisit }}">Request viewing<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+</div>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div role="status" class="sent">
+<span class="eyebrow">Request received</span>
+<strong>Thank you, {{ vName }}.</strong>
+<span>{{ sentLine }}</span>
+<button class="btn btn-outline-light btn-sm lt-btn" type="button" onClick="{{ resetVisit }}">Change request</button>
+</div>
+</sc-if>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr">
+<div class="wrap">
+<div class="ftr-top">
+<a href="#top" class="ftr-brand" aria-label="Back to top">Living <em>Tomorrow</em></a>
+<nav class="ftr-links" aria-label="Footer">
+<a href="#residences">Residences</a>
+<a href="#rooms">Rooms</a>
+<a href="#atelier">Atelier</a>
+<a href="#light">Light</a>
+<a href="#visit">Visit</a>
+</nav>
+</div>
+<div class="ftr-bot"><span>A speculative exhibition. All residences are concept studies.</span><a href="#top">Back to top ↑</a></div>
+</div>
+</footer>
+</div>
