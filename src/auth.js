@@ -6,17 +6,25 @@ import {
 import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 
+/* Firebase web config. These values are public identifiers (not secrets), so they are
+   safe in client code. VITE_* env vars override them if set (e.g. in Vercel). */
+const env = import.meta.env || {};
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  apiKey: env.VITE_FIREBASE_API_KEY || 'AIzaSyDGMyRRKStK_-LgXmjPkECM1tChgDQ88Kc',
+  authDomain: env.VITE_FIREBASE_AUTH_DOMAIN || 'farnesyl-c181f.firebaseapp.com',
+  projectId: env.VITE_FIREBASE_PROJECT_ID || 'farnesyl-c181f',
+  storageBucket: env.VITE_FIREBASE_STORAGE_BUCKET || 'farnesyl-c181f.firebasestorage.app',
+  messagingSenderId: env.VITE_FIREBASE_MESSAGING_SENDER_ID || '379448208224',
+  appId: env.VITE_FIREBASE_APP_ID || '1:379448208224:web:533996db1a371db3938c05',
 };
 
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
+/* Never let an auth problem take the whole site down: if init fails, the site still renders. */
+let auth = null;
+try {
+  auth = getAuth(initializeApp(firebaseConfig));
+} catch (e) {
+  console.error('Firebase auth failed to initialise:', e);
+}
 
 const ERRORS = {
   'auth/invalid-email': 'That email address looks invalid.',
@@ -157,6 +165,7 @@ export function initAuth(accent = '#C8FF4D') {
     close();
   }));
 
+  if (!auth) return;
   onAuthStateChanged(auth, (u) => {
     user = u;
     widgets.forEach((w) => w.render());
